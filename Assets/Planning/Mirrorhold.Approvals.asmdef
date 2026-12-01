@@ -1,0 +1,8 @@
+{
+  "name": "Mirrorhold.Approvals",
+  "rootNamespace": "Mirrorhold.Planning",
+  "references": [
+    "UnityEngine.UI",
+    "Unity.InputSystem"
+  ]
+}

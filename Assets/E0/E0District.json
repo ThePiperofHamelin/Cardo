@@ -1,0 +1,49 @@
+{
+  "width": 18,
+  "depth": 14,
+  "warehouse": "warehouse",
+  "market": "market",
+  "exchangePlot": "north-block",
+  "designatedHome": "homes-a",
+  "garage": "garage",
+  "mainRoads": [
+    {"x": 5, "z": 0, "width": 1, "depth": 14}
+  ],
+  "sideRoads": [
+    {"x": 6, "z": 7, "width": 12, "depth": 1},
+    {"x": 6, "z": 11, "width": 7, "depth": 1},
+    {"x": 14, "z": 2, "width": 1, "depth": 5},
+    {"x": 16, "z": 5, "width": 1, "depth": 2}
+  ],
+  "drain": {"x": 7, "z": 2},
+  "roadFailure": {"x": 9, "z": 7},
+  "damage": [{"x": 10, "z": 5}],
+  "bypassAccess": {"x": 12, "z": 9},
+  "oldChannel": [{"x": 16, "z": 3}, {"x": 11, "z": 3}, {"x": 11, "z": 5}, {"x": 10, "z": 5}, {"x": 9, "z": 5}, {"x": 9, "z": 12}, {"x": 15, "z": 12}],
+  "collector": [{"x": 7, "z": 2}, {"x": 7, "z": 4}, {"x": 8, "z": 4}, {"x": 8, "z": 9}, {"x": 13, "z": 9}, {"x": 13, "z": 13}, {"x": 15, "z": 13}, {"x": 15, "z": 12}],
+  "bypass": [{"x": 11, "z": 5}, {"x": 11, "z": 8}, {"x": 12, "z": 8}, {"x": 12, "z": 10}, {"x": 15, "z": 10}, {"x": 15, "z": 12}],
+  "waterway": [],
+  "sightline": [{"x": 5, "z": 8}, {"x": 5, "z": 7}, {"x": 5, "z": 6}, {"x": 6, "z": 7}, {"x": 6, "z": 6}],
+  "throughRoute": [{"x": 5, "z": 9}, {"x": 5, "z": 7}, {"x": 5, "z": 4}],
+  "turningRoute": [{"x": 16, "z": 5}, {"x": 16, "z": 7}, {"x": 5, "z": 7}, {"x": 5, "z": 10}],
+  "buildings": [
+    {"id": "homes-b", "label": "Homes B", "use": "Housing", "x": 0, "z": 10, "width": 2, "depth": 2},
+    {"id": "homes-a", "label": "Homes A", "use": "Housing", "x": 2, "z": 10, "width": 3, "depth": 2, "movable": true, "rotatable": true},
+    {"id": "homes-small", "label": "H.", "use": "Housing", "x": 10, "z": 9, "width": 1, "depth": 2},
+    {"id": "row-houses", "label": "Row houses", "use": "Housing", "x": 6, "z": 12, "width": 3, "depth": 2},
+    {"id": "school", "label": "School", "use": "School", "x": 1, "z": 3, "width": 3, "depth": 2},
+    {"id": "clinic", "label": "Clinic", "use": "Clinic", "x": 1, "z": 1, "width": 2, "depth": 2},
+    {"id": "council", "label": "Council", "use": "Government", "x": 9, "z": 1, "width": 3, "depth": 2},
+    {"id": "pump", "label": "Pump", "use": "Pump", "x": 14, "z": 12, "width": 2, "depth": 2},
+    {"id": "shops", "label": "Shops", "use": "Shops", "x": 15, "z": 8, "width": 3, "depth": 2},
+    {"id": "playground", "label": "Playground", "use": "Playground", "x": 0, "z": 5, "width": 4, "depth": 2},
+    {"id": "warehouse", "label": "Independent warehouse", "use": "Warehouse", "x": 6, "z": 8, "width": 3, "depth": 3, "entrance": "S", "gateOffset": 1, "movable": true, "rotatable": true, "hazards": [{"x": -0.53, "z": 0.46, "width": 0.53, "depth": 2.53, "hatched": true}, {"x": 0, "z": 0.41, "width": 3, "depth": 0.61, "hatched": true}]},
+    {"id": "market", "label": "Market", "use": "Market", "x": 6, "z": 0, "width": 3, "depth": 3, "movable": true, "rotatable": true},
+    {"id": "garage", "label": "Underground garage", "use": "Garage", "x": 9, "z": 5, "width": 2, "depth": 2, "entrance": "N", "gateOffset": 0},
+    {"id": "factory", "label": "Fireworks factory", "use": "Factory", "x": 15, "z": 2, "width": 3, "depth": 3, "entrance": "N", "gateOffset": 1},
+    {"id": "north-block", "label": "North residential block", "use": "Housing", "x": 2, "z": 7, "width": 3, "depth": 3, "movable": true, "rotatable": true},
+    {"id": "market-court", "label": "Market court", "use": "PavedPad", "x": 11, "z": 9, "width": 2, "depth": 2},
+    {"id": "square", "label": "Square", "use": "Square", "x": 11, "z": 5, "width": 3, "depth": 2},
+    {"id": "storage-yard", "label": "Storage yard", "use": "StorageYard", "x": 15, "z": 0, "width": 3, "depth": 2}
+  ]
+}

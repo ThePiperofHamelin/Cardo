@@ -1,0 +1,13 @@
+{
+  "name": "Mirrorhold.E1.PlayTests",
+  "references": [
+    "Mirrorhold.E1",
+    "Mirrorhold.E0",
+    "Mirrorhold.Approvals",
+    "Unity.InputSystem",
+    "UnityEngine.UI"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

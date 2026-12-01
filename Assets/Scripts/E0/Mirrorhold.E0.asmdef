@@ -1,0 +1,5 @@
+{
+  "name": "Mirrorhold.E0",
+  "rootNamespace": "Mirrorhold.E0",
+  "references": ["Mirrorhold.Approvals", "Mirrorhold.GridRotation", "Mirrorhold.BuildingDescriptions", "Unity.InputSystem", "UnityEngine.UI"]
+}

@@ -1,0 +1,605 @@
+{
+  "width": 18,
+  "depth": 14,
+  "warehouse": "warehouse",
+  "market": "market",
+  "exchangePlot": "market-pad",
+  "designatedHome": "homes-a",
+  "garage": "garage",
+  "drain": {
+    "x": 7,
+    "z": 2
+  },
+  "mainRoads": [
+    {
+      "x": 5,
+      "z": 0,
+      "width": 1,
+      "depth": 14
+    }
+  ],
+  "sideRoads": [
+    {
+      "x": 6,
+      "z": 7,
+      "width": 12,
+      "depth": 1
+    },
+    {
+      "x": 6,
+      "z": 11,
+      "width": 7,
+      "depth": 1
+    },
+    {
+      "x": 14,
+      "z": 2,
+      "width": 1,
+      "depth": 5
+    },
+    {
+      "x": 16,
+      "z": 5,
+      "width": 1,
+      "depth": 2
+    }
+  ],
+  "buildings": [
+    {
+      "x": 0,
+      "z": 10,
+      "width": 2,
+      "depth": 2,
+      "id": "homes-b",
+      "label": "Homes B",
+      "use": "Housing",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0
+    },
+    {
+      "x": 2,
+      "z": 10,
+      "width": 3,
+      "depth": 2,
+      "id": "homes-a",
+      "label": "Homes A",
+      "use": "Housing",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0
+    },
+    {
+      "x": 10,
+      "z": 9,
+      "width": 1,
+      "depth": 2,
+      "id": "homes-small",
+      "label": "H.",
+      "use": "Housing",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0
+    },
+    {
+      "x": 6,
+      "z": 12,
+      "width": 3,
+      "depth": 2,
+      "id": "row-houses",
+      "label": "Row houses",
+      "use": "Housing",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0
+    },
+    {
+      "x": 1,
+      "z": 3,
+      "width": 3,
+      "depth": 2,
+      "id": "school",
+      "label": "School",
+      "use": "School",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0
+    },
+    {
+      "x": 1,
+      "z": 1,
+      "width": 2,
+      "depth": 2,
+      "id": "clinic",
+      "label": "Clinic",
+      "use": "Clinic",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0
+    },
+    {
+      "x": 9,
+      "z": 1,
+      "width": 3,
+      "depth": 2,
+      "id": "council",
+      "label": "Council",
+      "use": "Government",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0
+    },
+    {
+      "x": 14,
+      "z": 12,
+      "width": 2,
+      "depth": 2,
+      "id": "pump",
+      "label": "Pump",
+      "use": "Pump",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0
+    },
+    {
+      "x": 15,
+      "z": 8,
+      "width": 3,
+      "depth": 2,
+      "id": "shops",
+      "label": "Shops",
+      "use": "Shops",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0
+    },
+    {
+      "x": 0,
+      "z": 5,
+      "width": 4,
+      "depth": 2,
+      "id": "playground",
+      "label": "Playground",
+      "use": "Playground",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0
+    },
+    {
+      "x": 6,
+      "z": 8,
+      "width": 3,
+      "depth": 3,
+      "id": "warehouse",
+      "label": "Warehouse",
+      "use": "Warehouse",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0,
+      "entrance": "S",
+      "gateOffset": 1
+    },
+    {
+      "x": 6,
+      "z": 1,
+      "width": 3,
+      "depth": 2,
+      "id": "market",
+      "label": "Market",
+      "use": "Market",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0
+    },
+    {
+      "x": 9,
+      "z": 5,
+      "width": 2,
+      "depth": 2,
+      "id": "garage",
+      "label": "Garage",
+      "use": "Garage",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0,
+      "entrance": "N",
+      "gateOffset": 0
+    },
+    {
+      "x": 15,
+      "z": 2,
+      "width": 3,
+      "depth": 3,
+      "id": "factory",
+      "label": "Factory",
+      "use": "Factory",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0,
+      "entrance": "N",
+      "gateOffset": 1
+    },
+    {
+      "x": 2,
+      "z": 8,
+      "width": 3,
+      "depth": 2,
+      "id": "market-pad",
+      "label": "Market pad",
+      "use": "PavedPad",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0
+    },
+    {
+      "x": 11,
+      "z": 9,
+      "width": 2,
+      "depth": 2,
+      "id": "ramp-pad",
+      "label": "Ramp pad",
+      "use": "PavedPad",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0
+    },
+    {
+      "x": 11,
+      "z": 5,
+      "width": 3,
+      "depth": 2,
+      "id": "square",
+      "label": "Square",
+      "use": "Square",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0
+    },
+    {
+      "x": 15,
+      "z": 0,
+      "width": 3,
+      "depth": 2,
+      "id": "storage-yard",
+      "label": "Storage yard",
+      "use": "StorageYard",
+      "movable": true,
+      "rotatable": true,
+      "turns": 0
+    }
+  ],
+  "oldChannel": [{"x": 16, "z": 3}, {"x": 11, "z": 3}, {"x": 11, "z": 5}, {"x": 10, "z": 5}, {"x": 9, "z": 5}, {"x": 9, "z": 12}, {"x": 15, "z": 12}],
+  "collector": [{"x": 7, "z": 2}, {"x": 7, "z": 4}, {"x": 8, "z": 4}, {"x": 8, "z": 9}, {"x": 13, "z": 9}, {"x": 13, "z": 13}, {"x": 15, "z": 13}, {"x": 15, "z": 12}],
+  "bypass": [{"x": 11, "z": 5}, {"x": 11, "z": 8}, {"x": 12, "z": 8}, {"x": 12, "z": 10}, {"x": 15, "z": 10}, {"x": 15, "z": 12}],
+  "waterway": [
+    {
+      "x": 7,
+      "z": 2,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 7,
+      "z": 3,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 7,
+      "z": 4,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 8,
+      "z": 4,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 8,
+      "z": 5,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 8,
+      "z": 6,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 8,
+      "z": 7,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 8,
+      "z": 8,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 8,
+      "z": 9,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 9,
+      "z": 5,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 9,
+      "z": 6,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 9,
+      "z": 7,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 9,
+      "z": 8,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 9,
+      "z": 9,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 9,
+      "z": 10,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 9,
+      "z": 11,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 9,
+      "z": 12,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 10,
+      "z": 5,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 10,
+      "z": 9,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 10,
+      "z": 12,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 11,
+      "z": 3,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 11,
+      "z": 4,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 11,
+      "z": 5,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 11,
+      "z": 6,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 11,
+      "z": 7,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 11,
+      "z": 8,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 11,
+      "z": 9,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 11,
+      "z": 12,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 12,
+      "z": 3,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 12,
+      "z": 8,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 12,
+      "z": 9,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 12,
+      "z": 10,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 12,
+      "z": 12,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 13,
+      "z": 3,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 13,
+      "z": 9,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 13,
+      "z": 10,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 13,
+      "z": 11,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 13,
+      "z": 12,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 13,
+      "z": 13,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 14,
+      "z": 3,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 14,
+      "z": 10,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 14,
+      "z": 12,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 14,
+      "z": 13,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 15,
+      "z": 3,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 15,
+      "z": 10,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 15,
+      "z": 11,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 15,
+      "z": 12,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 15,
+      "z": 13,
+      "width": 1,
+      "depth": 1
+    },
+    {
+      "x": 16,
+      "z": 3,
+      "width": 1,
+      "depth": 1
+    }
+  ],
+  "damage": [
+    {
+      "x": 10,
+      "z": 5
+    }
+  ],
+  "sightline": [],
+  "throughRoute": [
+    {
+      "x": 5,
+      "z": 9
+    },
+    {
+      "x": 5,
+      "z": 7
+    },
+    {
+      "x": 5,
+      "z": 4
+    }
+  ],
+  "turningRoute": [
+    {
+      "x": 10,
+      "z": 7
+    },
+    {
+      "x": 5,
+      "z": 7
+    },
+    {
+      "x": 5,
+      "z": 4
+    }
+  ]
+}

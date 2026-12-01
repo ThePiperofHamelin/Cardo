@@ -1,0 +1,5 @@
+{
+  "name": "Mirrorhold.E0.PlayTests",
+  "references": ["Mirrorhold.Approvals", "Mirrorhold.GridRotation", "Mirrorhold.E0", "Mirrorhold.BuildingDescriptions", "Unity.InputSystem", "UnityEngine.UI", "Unity.TextMeshPro", "FMODUnity"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

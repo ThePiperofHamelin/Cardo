@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: baddaa840b4c538390fd035d0979d4a1, type: 3}
+  m_Name: RewindApproval
+  m_EditorClassIdentifier: 
+  requiredCount: 3
+  requireVehicleAccess: 0
+  rules:
+  - Criterion: 1
+    Title: Traffic
+    Explanation: Freight gates, the route through F7 and the market sightline. Pass at 60.
+  - Criterion: 2
+    Title: Housing
+    Explanation: Worker housing and its exit to the footpath or council alley. Pass at 60.
+  - Criterion: 4
+    Title: Drainage
+    Explanation: An open inlet and a working feed to the pumping station. Pass at 60.
+  - Criterion: 8
+    Title: Service coverage
+    Explanation: Access from homes to the market and public facilities. Pass at 60.

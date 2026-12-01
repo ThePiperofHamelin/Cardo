@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 574e2a3aecdf329458d5ac65660c0e16, type: 3}
+  m_Name: MirrorholdBuildingDescriptions
+  m_EditorClassIdentifier: Mirrorhold.BuildingDescriptions::Mirrorhold.BuildingDescriptions.BuildingDescriptionCatalog
+  entries:
+  - key: Factory
+    title: Fireworks Factory
+    description: It squats at the edge of the old town. Its walls were once painted a vivid yellow, and decades of gunpowder smoke have since cured them into a charred charcoal grey. Withered festival ribbons are tangled in the rusted wire fencing; when the wind blows, they make a dry, rasping sound. The factory's great chimney stands like a broken bone stabbed into the sky.
+    streetVoice: "I think I once heard talk of an expansion at the fireworks factory. Then the talk died away, and nobody knows what happened."
+    memory: "This was the proudest enterprise of the Carlo family, the developers. Once, every summer night in Mirrorhold was lit up like daylight by the fireworks made here. The old town called the factory \u201cthe Undying Sun\u201d. But nobody knew that the ageing powder magazine and the mined-out cavities beneath it had long been hollowed to nothing. Now, whenever it rains, a strange yellowish-brown liquid seeps up through the factory ground."
+    memoryVoice: "Perhaps they really did try to save the Undying Sun. But the sun will set in the end."
+    burnt: "the whole works has become an enormous charred crater; the roofs of every surrounding building were blown off by the blast wave."
+    renewed: "relocated; the site became a green park."
+  - key: Warehouse
+    title: Independent Warehouse
+    description: "A low, long building of grey-white and rust. On its wall, white paint once declared \u201CHAZARDOUS MATERIALS\u201D, washed by rain until only a blurred afterimage remains. The tin roof is patch upon patch, and the place always smells of sulphur."
+    streetVoice: "For a few years, trucks loaded up here and carried fireworks to every city. In those days people jokingly called the drivers Prometheus. Then one day, the fire happened."
+    memory: "After the disaster the warehouse did tighten its security for a while. Over the following decade or so, people let their guard down again; now you can even see a new generation of children sneaking around nearby to smoke, while the gatekeeper snores away."
+    memoryVoice: "It was only because the factory could not keep up with demand that the fire found so little explosive material to feed on. The survivors forgot fate's warning once again, and even dared to dance on the edge of a knife."
+    burnt: "burnt down to a bare frame; twisted sheet metal drapes the charred load-bearing columns like the skeleton of a giant animal."
+    contained: "But the crater left in that small area is still smoking, and the acrid smell annoys passers-by. They complain without end, wanting the traces of the explosion cleared away quickly. Nothing is left here at all."
+  - key: Government
+    title: Government and Square
+    description: A white, solemn building with an air of old and arrogant authority. The square before it was once paved with fine stone slabs; now it is full of cracks, and weeds push stubbornly out of the seams only to be cut back ruthlessly, as though someone were hiding the fact that this place is decaying.
+    streetVoice: "I used to pass by here as a child and imagine that one day I might work in a place like this. But when I grew up, the world I could see became much wider, and naturally I did not stay."
+    memory: "In the centre of the square stands a statue on a mottled pedestal: the bronze \u201cUndying Spark\u201d, erected by Pop Carlo, founder of the fireworks factory. Today pigeon droppings cover the hand that holds the torch, and cigarette butts and liquor bottles lie scattered around the base."
+    memoryVoice: "I remember that in those days, whenever liquor appeared on the square, it meant they had hit some enormous sales figure again. People laughed their hearts out, spilling liquor over the stones, as if the numbers would climb forever, as if the childhood dream that the world was bound to know my name."
+    burnt: "every pane of glass shattered; the bronze statue was half melted in the heat, one side of its face distorted, and it pitched head-first into the ruins."
+    subsided: "The central square collapses entirely, and the bronze \u201cUndying Spark\u201d that had stood there all along pitches head-first into the black hole below."
+    contained: "The rest of the city is in perfect order, its indicators flawless; the city hall has even hung celebratory banners."
+  - key: Square
+    title: Public square
+    description: The square was once paved with fine stone slabs; now it is full of cracks, and weeds push stubbornly out of the seams only to be cut back ruthlessly, as though someone were hiding the fact that this place is decaying.
+    streetVoice: "I used to pass by here as a child and imagine that one day I might work in a place like this. But when I grew up, the world I could see became much wider, and naturally I did not stay."
+    memory: "In the centre of the square stands a statue on a mottled pedestal: the bronze \u201cUndying Spark\u201d, erected by Pop Carlo, founder of the fireworks factory. Today pigeon droppings cover the hand that holds the torch, and cigarette butts and liquor bottles lie scattered around the base."
+    memoryVoice: "I remember that in those days, whenever liquor appeared on the square, it meant they had hit some enormous sales figure again. People laughed their hearts out, spilling liquor over the stones, as if the numbers would climb forever, as if the childhood dream that the world was bound to know my name."
+    burnt: "every pane of glass shattered; the bronze statue was half melted in the heat, one side of its face distorted, and it pitched head-first into the ruins."
+    renewed: "the bronze \u201cUndying Spark\u201d on the square is still mottled, but the cigarette butts around it have been swept away. A few children sit beneath the statue eating ice cream."
+    subsided: "The central square collapses entirely, and the bronze \u201cUndying Spark\u201d that had stood there all along pitches head-first into the black hole below."
+  - key: Market
+    title: Market
+    description: A long stretch of orange-red buildings; beneath the wavy awnings, crowded stalls, rusted tin pushcarts and peeling plaster. Even on the dullest of days, this is the place where the city's colours are strongest and its voices loudest.
+    streetVoice: "Half my time I spent drawing in the back row of the classroom; the other half I spent curled up behind my parents' stall, drawing. For the sake of the city's appearance, this place is to be cleaned up and rebuilt as well. When will the future city I sketched on paper ever come true?"
+    memory: "In fact, the heart of Mirrorhold. Here they sell clothes in season and out of season, home-grown produce still muddy with soil, and the gossip of the neighbourhood. So nobody wants it rebuilt into those tidy partitioned stalls; the citizens protest in unison, wanting to keep the order that grew here freely, even though the crowds hide a fair number of pilferers, and it is very easy to get lost."
+    memoryVoice: "Martha once kept a bakery here; early each morning the whole market smelled of that wheat. Then tourists came, drawn by its fame and gone again in a hurry, and Martha could not stand the fuss, so she closed the shop. Perhaps many things are like that, gone in a flash."
+    burnt: "the market's orange-red awnings are charred rags, and the tin pushcarts are blasted out of shape."
+    subsided: "You walk the silent streets and watch sewage pouring out of the underground pumping station flood the market that was once so busy."
+  - key: School
+    title: School and Playground
+    description: "A covered-corridor complex of red brick and pale brown plaster, in a typical old Mediterranean style. This was once Mirrorhold's proudest \u201Cpublic school\u201D. In that golden age, at the end of every school day hundreds of students poured out of here, chattering across the central square; that was the most alive moment the city had."
+    streetVoice: "This is where my architectural education began. I know every brick and every joint of it by heart. Even now, when my mind is tangled and I cannot find my way, I still draw the school grounds I know best."
+    memory: "On the school wall a graffiti wall more than ten metres long survives to this day, layer upon layer of signatures and drawings from every graduating class. They say that in some hidden corner someone painted in red: \u201cMirrorhold will never sink\u201d. But that slogan is now completely submerged."
+    memoryVoice: "I talk big about despising the people who deface buildings, but before graduation I secretly wrote my dream on that wall and let it drown among the rest. I have even forgotten what it was."
+    burnt: "a huge crater blown in the school playground. The classrooms that once rang with noise now have only black, empty windows. Wind whistles through the collapsed corridors like a shriek. The graffiti wall that bore \u201cMirrorhold will never sink\u201d peeled away entirely in the fire and became a heap of unrecognisable cinders."
+    subsided: "The fractures in the foundation reach the classroom wing, and huge cracks crawl like spiderwebs across the red-brick walls."
+  - key: Housing
+    title: Resident House / Housing Block
+    description: Grey-white buildings pressed tightly together, like a dense honeycomb. The narrow alleys never see sunlight; the laundry hung on the balconies flutters like a row of flags in the wind.
+    streetVoice: "The place I most wanted to escape, and the place I can never go back to. As a child I could not bear the cramped space, the space with no privacy at all. But now that I am alone, I find myself missing the days when someone was always worrying about me."
+    memory: "The houses here are usually handed down through several generations. Some people never leave this block in their whole lives. There are no secrets between neighbours: whoever dies, whoever is born, every balcony knows by the next day."
+    memoryVoice: "Perhaps I never really left this place either. Whenever I look back at it, it looks back at me for a long, long time."
+    burnt: "collapsed almost entirely; charred rebar juts straight at the sky, and homeless people sit among the ruins and stare blankly."
+    subsided: "Visible cracks appear across most of the housing block; walls peel away and the buildings become dangerous structures ready to fall at any moment."
+  - key: Clinic
+    title: Clinic
+    description: A low grey building with a faded white cross painted on its wall. The windows are very small, giving off a cold, quiet air that keeps people at a distance.
+    streetVoice: ""
+    memory: "In wartime this was a contact point for the underground resistance; in peacetime it became a shelter for birth, age, sickness and death. But shelter is always limited."
+    memoryVoice: ""
+  - key: Pump
+    title: Old Pumping Station / Clock Tower
+    description: The clock tower is the tallest building in the old town. No one knows on which dusk the hands at its top slowly stopped, and the bell has never rung since. The old pumping station on the ground floor keeps its gate shut tight; through the heavy iron door you can hear water echoing in the dark cavity below.
+    streetVoice: ""
+    memory: "As the ground was over-paved, the drainage system failed and the pumping station was abandoned. Someone once warned that falling groundwater levels would make the old town crack like a biscuit. It clearly did not raise anyone's alarm; people had too much else to worry about."
+    memoryVoice: ""
+    renewed: "exposed again, and became a clear open channel."
+    subsided: "You hear the hand of the clock tower finally drop, because the building has tilted, and it lands with a dull crack."
+  - key: Garage
+    title: Underground Garage
+    description: On the surface there is only an abrupt concrete two-way ramp; down the dim slope lie endless concrete columns and corners lit forever by a dim yellow light.
+    streetVoice: ""
+    memory: "This was the city hall's proudest \u201cmodernisation\u201d achievement. To build it, the city lost a forest thirty years in the growing. It swallowed the trees, and stirred the geological structure below as well."
+    memoryVoice: ""
+    renewed: "filled in and turned into a sunken green plaza."
+    subsided: "The roof of the garage caves in completely and, together with the square above it, sinks into the earth. It becomes a black pit of unfathomable depth, groundwater bubbling up from the bottom."
+  - key: Church
+    title: Church and Cemetery
+    description: A Gothic spire, with stained-glass windows. Beside the church stand rows of neat white headstones, still among the forest. Here the dead are equal to the living.
+    streetVoice: ""
+    memory: "The pastor is perhaps the only one who remembers every name of the dead. Wherever and whenever, he is never touched by this city; people come here furious or fretful, and find themselves calming down without knowing why."
+    memoryVoice: ""

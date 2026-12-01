@@ -1,0 +1,5 @@
+{
+  "name": "Mirrorhold.BuildingDescriptions",
+  "rootNamespace": "Mirrorhold.BuildingDescriptions",
+  "references": ["Unity.InputSystem", "UnityEngine.UI"]
+}

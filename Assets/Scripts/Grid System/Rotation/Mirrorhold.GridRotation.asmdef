@@ -1,0 +1,5 @@
+{
+  "name": "Mirrorhold.GridRotation",
+  "rootNamespace": "Mirrorhold.Planning",
+  "references": ["Unity.InputSystem"]
+}

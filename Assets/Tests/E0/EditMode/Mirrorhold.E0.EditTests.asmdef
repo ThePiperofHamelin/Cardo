@@ -1,0 +1,6 @@
+{
+  "name": "Mirrorhold.E0.EditTests",
+  "references": ["Mirrorhold.Approvals", "Mirrorhold.GridRotation", "Mirrorhold.E0"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}
